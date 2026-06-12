@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>[Your Name] · AI/ML Engineer & Data Scientist</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@2.44.0/tabler-icons.min.css">
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap');
+  *{margin:0;padding:0;box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{background:#0a0a0f;color:#e2e8f0;font-family:'Inter',sans-serif;line-height:1.6;}
+  :root{
+    --bg:#0a0a0f;--bg2:#111118;--bg3:#1a1a28;--bg4:#22223a;
+    --accent:#7c6ff7;--accent2:#a78bfa;--accent3:#c4b5fd;
+    --cyan:#22d3ee;--green:#34d399;--amber:#fbbf24;--coral:#f87171;
+    --text:#e2e8f0;--muted:#94a3b8;--faint:#475569;
+    --border:#2d2d4e;
+  }
+  nav{position:sticky;top:0;z-index:100;background:rgba(10,10,15,0.92);backdrop-filter:blur(12px);border-bottom:1px solid var(--border);padding:0 2rem;display:flex;align-items:center;justify-content:space-between;height:56px;}
+  .nav-logo{font-size:15px;font-weight:600;color:var(--accent2);letter-spacing:.5px;}
+  .nav-links{display:flex;gap:1.5rem;}
+  .nav-links a{font-size:13px;color:var(--muted);text-decoration:none;transition:color .2s;}
+  .nav-links a:hover{color:var(--accent3);}
+  section{padding:4rem 2rem;max-width:900px;margin:0 auto;}
+  .hero{min-height:88vh;display:flex;flex-direction:column;justify-content:center;padding-top:3rem;}
+  .hero-tag{display:inline-block;background:rgba(124,111,247,.15);border:1px solid rgba(124,111,247,.3);color:var(--accent3);font-size:12px;padding:4px 14px;border-radius:20px;margin-bottom:1.5rem;letter-spacing:.5px;}
+  .hero h1{font-size:clamp(2rem,5vw,3.2rem);font-weight:600;line-height:1.15;color:#fff;margin-bottom:.75rem;}
+  .hero h1 span{background:linear-gradient(135deg,var(--accent),var(--cyan));-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;}
+  .hero-sub{font-size:17px;color:var(--muted);max-width:580px;margin-bottom:2rem;}
+  .hero-badges{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:2.5rem;}
+  .badge{font-size:12px;padding:5px 12px;border-radius:20px;border:1px solid;font-weight:500;}
+  .badge-purple{background:rgba(124,111,247,.1);border-color:rgba(124,111,247,.35);color:var(--accent3);}
+  .badge-cyan{background:rgba(34,211,238,.08);border-color:rgba(34,211,238,.3);color:var(--cyan);}
+  .badge-green{background:rgba(52,211,153,.08);border-color:rgba(52,211,153,.3);color:var(--green);}
+  .badge-amber{background:rgba(251,191,36,.08);border-color:rgba(251,191,36,.3);color:var(--amber);}
+  .cta-row{display:flex;gap:1rem;flex-wrap:wrap;}
+  .btn-primary{background:var(--accent);color:#fff;border:none;padding:10px 24px;border-radius:8px;font-size:14px;font-weight:500;cursor:pointer;transition:opacity .2s;text-decoration:none;display:inline-block;}
+  .btn-primary:hover{opacity:.85;}
+  .btn-outline{background:transparent;color:var(--accent3);border:1px solid rgba(124,111,247,.4);padding:10px 24px;border-radius:8px;font-size:14px;font-weight:500;cursor:pointer;transition:all .2s;text-decoration:none;display:inline-block;}
+  .btn-outline:hover{background:rgba(124,111,247,.1);}
+  .contact-row{display:flex;gap:1.5rem;flex-wrap:wrap;margin-top:1.5rem;}
+  .contact-item{display:flex;align-items:center;gap:6px;font-size:13px;color:var(--muted);}
+  .contact-item i{color:var(--accent2);}
+  .section-label{font-size:11px;letter-spacing:2px;text-transform:uppercase;color:var(--accent);font-weight:600;margin-bottom:.75rem;}
+  .section-title{font-size:clamp(1.4rem,3vw,1.9rem);font-weight:600;color:#fff;margin-bottom:.5rem;}
+  .section-divider{width:40px;height:3px;background:linear-gradient(90deg,var(--accent),var(--cyan));border-radius:2px;margin-bottom:2rem;}
+  .summary-box{background:var(--bg3);border:1px solid var(--border);border-left:3px solid var(--accent);border-radius:10px;padding:1.5rem;font-size:15px;color:#cbd5e1;line-height:1.75;}
+  .skills-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1rem;}
+  .skill-card{background:var(--bg2);border:1px solid var(--border);border-radius:10px;padding:1.25rem;}
+  .skill-card-title{font-size:12px;font-weight:600;letter-spacing:.5px;text-transform:uppercase;margin-bottom:1rem;}
+  .skill-pill{display:inline-block;font-size:11.5px;padding:3px 10px;border-radius:14px;margin:3px 2px;background:var(--bg4);border:1px solid var(--border);color:var(--muted);}
+  .exp-timeline{position:relative;padding-left:1.5rem;}
+  .exp-timeline::before{content:'';position:absolute;left:0;top:8px;bottom:0;width:2px;background:linear-gradient(180deg,var(--accent),transparent);}
+  .exp-item{position:relative;margin-bottom:2.5rem;}
+  .exp-dot{position:absolute;left:-1.85rem;top:6px;width:10px;height:10px;border-radius:50%;background:var(--accent);border:2px solid var(--bg);}
+  .exp-header{margin-bottom:.5rem;}
+  .exp-title{font-size:16px;font-weight:600;color:#fff;}
+  .exp-company{font-size:14px;color:var(--accent2);font-weight:500;}
+  .exp-meta{font-size:12px;color:var(--muted);margin-top:2px;}
+  .exp-bullets{list-style:none;padding:0;margin-top:.75rem;}
+  .exp-bullets li{font-size:14px;color:#94a3b8;padding:4px 0 4px 1rem;position:relative;line-height:1.55;}
+  .exp-bullets li::before{content:'▸';position:absolute;left:0;color:var(--accent);font-size:11px;top:6px;}
+  .projects-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.25rem;}
+  .project-card{background:var(--bg2);border:1px solid var(--border);border-radius:12px;padding:1.5rem;transition:border-color .25s,transform .25s;}
+  .project-card:hover{border-color:rgba(124,111,247,.5);transform:translateY(-3px);}
+  .project-icon{width:40px;height:40px;border-radius:8px;display:flex;align-items:center;justify-content:center;margin-bottom:1rem;}
+  .project-card h3{font-size:15px;font-weight:600;color:#fff;margin-bottom:.5rem;}
+  .project-card p{font-size:13px;color:var(--muted);line-height:1.6;margin-bottom:1rem;}
+  .project-tags{display:flex;flex-wrap:wrap;gap:.35rem;}
+  .ptag{font-size:11px;padding:2px 8px;border-radius:10px;background:var(--bg3);border:1px solid var(--border);color:var(--faint);}
+  .cert-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:.75rem;}
+  .cert-item{background:var(--bg2);border:1px solid var(--border);border-radius:8px;padding:1rem;display:flex;align-items:flex-start;gap:.75rem;}
+  .cert-item i{color:var(--amber);font-size:18px;margin-top:2px;flex-shrink:0;}
+  .cert-item p{font-size:13px;color:#94a3b8;line-height:1.45;}
+  .cert-item span{font-size:11px;color:var(--faint);}
+  .contact-section{background:var(--bg3);border:1px solid var(--border);border-radius:14px;padding:2.5rem;text-align:center;}
+  .contact-section h2{font-size:1.6rem;color:#fff;margin-bottom:.5rem;}
+  .contact-section p{color:var(--muted);font-size:15px;margin-bottom:2rem;}
+  .contact-links{display:flex;justify-content:center;gap:1rem;flex-wrap:wrap;}
+  .contact-link{display:flex;align-items:center;gap:8px;background:var(--bg4);border:1px solid var(--border);color:var(--muted);text-decoration:none;padding:10px 20px;border-radius:8px;font-size:14px;transition:all .2s;}
+  .contact-link:hover{border-color:var(--accent);color:var(--accent3);}
+  footer{text-align:center;padding:2rem;color:var(--faint);font-size:12px;border-top:1px solid var(--border);}
+  @media(max-width:600px){
+    nav{padding:0 1rem;}
+    .nav-links{gap:.75rem;}
+    section{padding:3rem 1.25rem;}
+  }
+</style>
+</head>
+<body>
+
+<nav>
+  <span class="nav-logo">[Your Name] · AI/ML</span>
+  <div class="nav-links">
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#experience">Experience</a>
+    <a href="#projects">Projects</a>
+    <a href="#certifications">Certs</a>
+    <a href="#contact">Contact</a>
+  </div>
+</nav>
+
+<section class="hero" id="about">
+  <span class="hero-tag">👋 Open to Opportunities</span>
+  <h1>Hi, I'm <span>[Your Name]</span><br>AI/ML Engineer &amp; Data Scientist</h1>
+  <p class="hero-sub">Building intelligent systems at the intersection of LLMs, agentic AI, and real-world data — from RAG pipelines to production ML models.</p>
+  <div class="hero-badges">
+    <span class="badge badge-purple">Generative AI</span>
+    <span class="badge badge-cyan">RAG Pipelines</span>
+    <span class="badge badge-green">Agentic AI</span>
+    <span class="badge badge-amber">Power BI</span>
+    <span class="badge badge-purple">LLM Integration</span>
+    <span class="badge badge-cyan">Python &amp; SQL</span>
+    <span class="badge badge-green">Prompt Engineering</span>
+  </div>
+  <div class="cta-row">
+    <a href="#projects" class="btn-primary">View Projects</a>
+    <a href="#contact" class="btn-outline">Contact Me</a>
+  </div>
+  <div class="contact-row">
+    <span class="contact-item"><i class="ti ti-map-pin"></i> Hyderabad, India</span>
+    <span class="contact-item"><i class="ti ti-mail"></i> [email@domain.com]</span>
+    <span class="contact-item"><i class="ti ti-brand-linkedin"></i> linkedin.com/in/[your-id]</span>
+    <span class="contact-item"><i class="ti ti-phone"></i> [phone]</span>
+  </div>
+</section>
+
+<section>
+  <div class="section-label">About Me</div>
+  <div class="section-title">Professional Summary</div>
+  <div class="section-divider"></div>
+  <div class="summary-box">
+    Results-driven AI/ML Engineer with hands-on expertise in LLM integration, RAG architectures, agentic AI workflows, and production-grade machine learning. Experienced in designing and deploying supervised/unsupervised ML models, building LLM-as-judge evaluation frameworks, and operationalizing end-to-end data science pipelines. Proficient in Python, SQL, and cloud platforms (AWS, Azure). Strong communicator who bridges technical execution with business outcomes — enabling data-driven decisions across sales, healthcare, and e-commerce domains.
+  </div>
+</section>
+
+<section id="skills">
+  <div class="section-label">What I Know</div>
+  <div class="section-title">Core Skills</div>
+  <div class="section-divider"></div>
+  <div class="skills-grid">
+    <div class="skill-card">
+      <div class="skill-card-title" style="color:#a78bfa"><i class="ti ti-brain"></i> AI / ML</div>
+      <span class="skill-pill">Supervised ML</span><span class="skill-pill">Unsupervised ML</span><span class="skill-pill">Deep Learning</span><span class="skill-pill">TensorFlow</span><span class="skill-pill">Scikit-Learn</span><span class="skill-pill">NLP</span><span class="skill-pill">Sentiment Analysis</span>
+    </div>
+    <div class="skill-card">
+      <div class="skill-card-title" style="color:#22d3ee"><i class="ti ti-robot"></i> Generative AI</div>
+      <span class="skill-pill">Prompt Engineering</span><span class="skill-pill">RAG Pipelines</span><span class="skill-pill">LangChain</span><span class="skill-pill">OpenAI API</span><span class="skill-pill">Hugging Face</span><span class="skill-pill">LLM-as-Judge</span>
+    </div>
+    <div class="skill-card">
+      <div class="skill-card-title" style="color:#34d399"><i class="ti ti-tournament"></i> Agentic AI</div>
+      <span class="skill-pill">Multi-Agent Systems</span><span class="skill-pill">Agentic Workflows</span><span class="skill-pill">n8n</span><span class="skill-pill">Make.com</span><span class="skill-pill">AI Automation</span>
+    </div>
+    <div class="skill-card">
+      <div class="skill-card-title" style="color:#fbbf24"><i class="ti ti-chart-bar"></i> Data & BI</div>
+      <span class="skill-pill">Power BI</span><span class="skill-pill">DAX</span><span class="skill-pill">Power Query</span><span class="skill-pill">SQL</span><span class="skill-pill">Data Visualization</span><span class="skill-pill">Statistical Analysis</span>
+    </div>
+    <div class="skill-card">
+      <div class="skill-card-title" style="color:#f87171"><i class="ti ti-code"></i> Programming</div>
+      <span class="skill-pill">Python</span><span class="skill-pill">SQL / PL-SQL</span><span class="skill-pill">Pandas</span><span class="skill-pill">NumPy</span><span class="skill-pill">Matplotlib</span><span class="skill-pill">OpenCV</span>
+    </div>
+    <div class="skill-card">
+      <div class="skill-card-title" style="color:#c4b5fd"><i class="ti ti-cloud"></i> Cloud & Tools</div>
+      <span class="skill-pill">AWS Bedrock</span><span class="skill-pill">Azure</span><span class="skill-pill">Git</span><span class="skill-pill">Jupyter</span><span class="skill-pill">Google Colab</span><span class="skill-pill">VS Code</span>
+    </div>
+  </div>
+</section>
+
+<section id="experience">
+  <div class="section-label">Where I've Worked</div>
+  <div class="section-title">Experience</div>
+  <div class="section-divider"></div>
+  <div class="exp-timeline">
+
+    <div class="exp-item">
+      <div class="exp-dot"></div>
+      <div class="exp-header">
+        <div class="exp-title">AI Engineer Intern</div>
+        <div class="exp-company">Ismile Technologies</div>
+        <div class="exp-meta">Oct 2025 – Present &nbsp;·&nbsp; Hyderabad, India</div>
+      </div>
+      <ul class="exp-bullets">
+        <li>Implemented daily token usage limits for Lina Agent (LLM-based) as part of a 7-day free trial system — tracking and validating token consumption across diverse user flows.</li>
+        <li>Conducted end-to-end platform testing for live SaaS client launch (huwya.ai), validating RTL/LTR alignment, feature correctness, and UX stability in real-time scenarios.</li>
+        <li>Tested WayFinder Agent across English &amp; Egyptian Arabic — validating conversational flow accuracy, edge-case handling, and agentic behaviour evaluation.</li>
+        <li>Implemented and tested 7-day free trial flows for Stripe &amp; PayPal, validating subscription lifecycle transitions and payment state management.</li>
+        <li>Built and tested webhooks for automated payment renewal workflows — verifying event handling for successful payments, renewals, and failure/retry scenarios.</li>
+        <li>Created technical documentation and flow diagrams for payment gateway integrations, improving clarity for dev and QA teams.</li>
+        <li>Assigned to Agentic Factory — building and evaluating multi-agent AI workflows.</li>
+      </ul>
+    </div>
+
+    <div class="exp-item">
+      <div class="exp-dot"></div>
+      <div class="exp-header">
+        <div class="exp-title">AI–ML Engineer Trainee</div>
+        <div class="exp-company">NSIC (National Small Industries Corporation)</div>
+        <div class="exp-meta">Jul 2024 – Sep 2024</div>
+      </div>
+      <ul class="exp-bullets">
+        <li>Engineered API-driven AI workflows integrating OpenAI API to automate complex tasks, reducing manual effort.</li>
+        <li>Developed and deployed supervised/unsupervised ML models using Python, Pandas, NumPy, and Scikit-Learn.</li>
+        <li>Conducted data analysis and visualization to extract actionable insights from large, complex datasets.</li>
+      </ul>
+    </div>
+
+    <div class="exp-item">
+      <div class="exp-dot"></div>
+      <div class="exp-header">
+        <div class="exp-title">Prompt Engineering with Generative AI Intern</div>
+        <div class="exp-company">NSIC</div>
+        <div class="exp-meta">Jun 2024 – Aug 2024</div>
+      </div>
+      <ul class="exp-bullets">
+        <li>Applied chain-of-thought, few-shot, and instruction tuning strategies to enhance AI output quality across text and image modalities.</li>
+        <li>Worked with LangChain and Hugging Face Transformers to design and refine generative AI pipelines.</li>
+      </ul>
+    </div>
+
+    <div class="exp-item">
+      <div class="exp-dot"></div>
+      <div class="exp-header">
+        <div class="exp-title">Data Analytics Intern</div>
+        <div class="exp-company">Accenture (via Centum Foundation)</div>
+        <div class="exp-meta">Jan 2023 – Mar 2023</div>
+      </div>
+      <ul class="exp-bullets">
+        <li>Designed and delivered interactive Power BI dashboards tracking KPIs, sales trends, and operational metrics for strategic business decisions.</li>
+        <li>Applied Python, SQL, and DAX to clean, transform, and model large datasets; built structured data pipelines for scalable reporting.</li>
+      </ul>
+    </div>
+
+  </div>
+</section>
+
+<section id="projects">
+  <div class="section-label">What I've Built</div>
+  <div class="section-title">Key Projects</div>
+  <div class="section-divider"></div>
+  <div class="projects-grid">
+
+    <div class="project-card">
+      <div class="project-icon" style="background:rgba(124,111,247,.15)"><i class="ti ti-pill" style="color:#a78bfa;font-size:22px"></i></div>
+      <h3>Drug Recommendation System</h3>
+      <p>NLP-powered sentiment analysis on drug reviews using a Multi-Layer Perceptron classifier — achieved 93% accuracy in predicting drug sentiment to support healthcare decisions.</p>
+      <div class="project-tags">
+        <span class="ptag">Python</span><span class="ptag">TensorFlow</span><span class="ptag">NLP</span><span class="ptag">Scikit-Learn</span><span class="ptag">MLP</span>
+      </div>
+    </div>
+
+    <div class="project-card">
+      <div class="project-icon" style="background:rgba(34,211,238,.1)"><i class="ti ti-chart-line" style="color:#22d3ee;font-size:22px"></i></div>
+      <h3>AI Sales Analytics Dashboard</h3>
+      <p>End-to-end Power BI dashboard for Blinkit e-commerce data — DAX KPIs, drill-downs, Python/SQL data pipeline, and interactive slicers for stakeholder self-service.</p>
+      <div class="project-tags">
+        <span class="ptag">Power BI</span><span class="ptag">DAX</span><span class="ptag">SQL</span><span class="ptag">Python</span><span class="ptag">Power Query</span>
+      </div>
+    </div>
+
+    <div class="project-card">
+      <div class="project-icon" style="background:rgba(52,211,153,.1)"><i class="ti ti-camera" style="color:#34d399;font-size:22px"></i></div>
+      <h3>Virtual Try-On — Fashion Mirror</h3>
+      <p>Real-time virtual mirror using OpenCV for fashion accessory preview — improved digital engagement and e-commerce UX by simulating live product interaction.</p>
+      <div class="project-tags">
+        <span class="ptag">Python</span><span class="ptag">OpenCV</span><span class="ptag">Image Processing</span>
+      </div>
+    </div>
+
+    <div class="project-card">
+      <div class="project-icon" style="background:rgba(251,191,36,.1)"><i class="ti ti-robot" style="color:#fbbf24;font-size:22px"></i></div>
+      <h3>Lina Agent — Token Limit System</h3>
+      <p>Designed and validated daily token usage limits for an LLM conversational agent within a 7-day trial system — mirroring production AI rate-limiting patterns at scale.</p>
+      <div class="project-tags">
+        <span class="ptag">LLM</span><span class="ptag">Token Management</span><span class="ptag">Agentic AI</span><span class="ptag">QA</span>
+      </div>
+    </div>
+
+    <div class="project-card">
+      <div class="project-icon" style="background:rgba(248,113,113,.1)"><i class="ti ti-credit-card" style="color:#f87171;font-size:22px"></i></div>
+      <h3>Payment Gateway Automation</h3>
+      <p>Implemented and tested Stripe &amp; PayPal webhooks for auto-renewal flows — verified event-driven payment lifecycle, failure/retry handling, and subscription state transitions.</p>
+      <div class="project-tags">
+        <span class="ptag">Stripe</span><span class="ptag">PayPal</span><span class="ptag">Webhooks</span><span class="ptag">Backend</span>
+      </div>
+    </div>
+
+    <div class="project-card">
+      <div class="project-icon" style="background:rgba(167,139,250,.1)"><i class="ti ti-compass" style="color:#c4b5fd;font-size:22px"></i></div>
+      <h3>WayFinder Agent — Multilingual QA</h3>
+      <p>Validated conversational flow accuracy for WayFinder Agent across English and Egyptian Arabic — edge-case testing, agent behaviour validation, and LLM evaluation.</p>
+      <div class="project-tags">
+        <span class="ptag">LLM Testing</span><span class="ptag">Multilingual NLP</span><span class="ptag">Agent Eval</span>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<section id="certifications">
+  <div class="section-label">Learning & Growth</div>
+  <div class="section-title">Certifications</div>
+  <div class="section-divider"></div>
+  <div class="cert-grid">
+    <div class="cert-item"><i class="ti ti-certificate"></i><div><p>Generative AI &amp; AI Automation Bootcamp</p><span>Outskill · 2025</span></div></div>
+    <div class="cert-item"><i class="ti ti-certificate"></i><div><p>AI Dashboards using Microsoft Power BI</p><span>Skill Nation</span></div></div>
+    <div class="cert-item"><i class="ti ti-certificate"></i><div><p>Prompt Engineering with Generative AI</p><span>NSIC</span></div></div>
+    <div class="cert-item"><i class="ti ti-certificate"></i><div><p>AI–Machine Learning Engineer Trainee</p><span>NSIC</span></div></div>
+    <div class="cert-item"><i class="ti ti-certificate"></i><div><p>Data Analytics Internship</p><span>Accenture / Centum Foundation</span></div></div>
+    <div class="cert-item"><i class="ti ti-certificate"></i><div><p>Java Full Stack Development</p><span>Kodnest</span></div></div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="contact-section">
+    <div class="section-label" style="margin-bottom:.5rem">Let's Connect</div>
+    <h2>Get In Touch</h2>
+    <p>Open to full-time AI/ML roles, data science positions, and internship opportunities across India.</p>
+    <div class="contact-links">
+      <a href="mailto:[email@domain.com]" class="contact-link"><i class="ti ti-mail"></i> [email@domain.com]</a>
+      <a href="https://linkedin.com/in/[your-id]" target="_blank" class="contact-link"><i class="ti ti-brand-linkedin"></i> LinkedIn</a>
+      <a href="tel:[phone]" class="contact-link"><i class="ti ti-phone"></i> [phone]</a>
+      <span class="contact-link"><i class="ti ti-map-pin"></i> Hyderabad, India</span>
+    </div>
+  </div>
+</section>
+
+<footer>Built with love · [Your Name] · AI/ML Engineer &amp; Data Scientist · 2025</footer>
+
+</body>
+</html>
